@@ -238,6 +238,7 @@ If you find this repository helpful, please consider citing:
 * An Embodied Generalist Agent in 3D World [[Paper]](https://arxiv.org/pdf/2311.12871.pdf)[[Project]](https://embodied-generalist.github.io/)[[Code]](https://github.com/embodied-generalist/embodied-generalist)
 
 ### Simulators
+* BotsTest AI Lab: Zero-install browser robotics simulation workbench powered by MuJoCo 4.2.0 WASM and Rapier3D across 74 official MuJoCo Menagerie robots with 3-tier tasks and VLA policy evaluation [[Project]](https://ai.botstest.com/)
 * Gibson Env: real-world perception for embodied agents [[Paper]](https://arxiv.org/abs/1808.10654)
 * iGibson 2.0: Object-Centric Simulation for Robot Learning of Everyday Household Tasks [[Paper]](https://arxiv.org/abs/2108.03272)[[Project]](https://svl.stanford.edu/igibson/)
 * BEHAVIOR-1k: A benchmark for embodied AI with 1,000 everyday activities and realistic simulation [[Paper]](https://openreview.net/forum?id=_8DoIe8G3t)[[Project]](https://behavior.stanford.edu/behavior-1k)
